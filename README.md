@@ -1,0 +1,2 @@
+I am a self-taught painter of French, British and Gabonese heritage. Trained in Art History with a Master's in Museum Education and Heritage Studies, I work in oil to reinterpret European portraiture from the sixteenth to the twentieth century, placing Black women — mythical, royal, or overlooked — at the centre of the canvas. Drawing on archival research, Pre-Raphaelite imagery, medieval manuscripts and African statuary, my work examines migration, interculturality and the politics of representation.
+
